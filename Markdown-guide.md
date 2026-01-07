@@ -53,6 +53,21 @@ This ~~word~~ is crossed out
 This `word` is a variable
 ```
 
+## Paragraphs
+
+```md
+This is a paragraph
+
+This is another paragraph
+```
+
+## Line break
+
+```md
+This is a line<br>
+This is other line in the same paragraph
+```
+
 ## List of elements (order doesn't matter)
 
 ```md
@@ -82,3 +97,13 @@ This `word` is a variable
 This is the code
 ```
 ````
+
+## Horizontal rule
+
+```md
+This is a paragraph.
+
+---
+
+This is other paragraph separated by an horizontal rule.
+```
