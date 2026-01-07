@@ -26,7 +26,7 @@
 ```md
 [This is the text](https://example.com){target=_blank}
 
-![This is the alt text](image.png){width=123 .classname}
+![This is the alt text](image.png){width=123 .classname #id}
 ```
 
 ## Bold style
